@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import MidnightTide from './ui/MidnightTide';
 import MagneticButton from './ui/MagneticButton';
+import Typewriter from './ui/Typewriter';
 
 const Hero = () => {
     return (
@@ -26,9 +27,9 @@ const Hero = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.1 }}
-                    className="text-5xl md:text-8xl font-gothic text-silver mb-6 leading-tight"
+                    className="text-5xl md:text-8xl font-gothic text-silver mb-6 leading-tight min-h-[1.2em]"
                 >
-                    Get Paid to Ship.
+                    <Typewriter />
                 </motion.h1>
 
                 <motion.p

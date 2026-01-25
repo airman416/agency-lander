@@ -98,6 +98,7 @@ const Transmutation = () => {
                                 animate={{ rotate: 360 }}
                                 transition={{ repeat: Infinity, duration: 2, ease: "linear" }}
                                 className="w-16 h-16 border-4 border-electric-violet border-t-transparent rounded-full"
+                                style={{ borderRadius: '50%' }}
                             />
                         </div>
                     )}

@@ -7,14 +7,17 @@ import ScrollProgress from './components/ui/ScrollProgress';
 import Spotlight from './components/ui/Spotlight';
 import Marquee from './components/ui/Marquee';
 import Transmutation from './components/Transmutation';
+import IronFilings from './components/ui/IronFilings';
 
 function App() {
   return (
-    <div className="min-h-screen bg-midnight selection:bg-electric-violet selection:text-white relative">
+    <div className="min-h-screen selection:bg-electric-violet selection:text-white relative">
+      <div className="fixed inset-0 bg-midnight -z-50" />
       <ScrollProgress />
       <Spotlight />
 
       <div className="fixed inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-electric-violet/10 via-transparent to-transparent pointer-events-none -z-10" />
+      <IronFilings />
 
       <div className="relative z-10">
         <Navbar />
