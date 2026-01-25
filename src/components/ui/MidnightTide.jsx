@@ -4,10 +4,10 @@ import { motion } from 'framer-motion';
 const MidnightTide = () => {
     return (
         <div
-            className="absolute bottom-0 left-0 right-0 w-full h-[60vh] overflow-hidden pointer-events-none -z-10"
+            className="fixed bottom-0 left-0 right-0 w-full h-[60vh] overflow-hidden pointer-events-none z-0"
             style={{
-                maskImage: 'linear-gradient(to bottom, black 0%, black 60%, transparent 100%), linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%)',
-                WebkitMaskImage: 'linear-gradient(to bottom, black 0%, black 60%, transparent 100%), linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%)',
+                maskImage: 'linear-gradient(to top, black 0%, black 60%, transparent 100%), linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%)',
+                WebkitMaskImage: 'linear-gradient(to top, black 0%, black 60%, transparent 100%), linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%)',
                 maskComposite: 'intersect',
                 WebkitMaskComposite: 'source-in'
             }}
