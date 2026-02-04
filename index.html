@@ -1,23 +1,37 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>helmlabs-landing</title>
-  </head>
-  <body>
-    <!-- Hidden form for Netlify to detect during build (required for React SPAs) -->
-    <form name="partnership-application" netlify netlify-honeypot="bot-field" hidden>
-      <input type="text" name="name" />
-      <input type="email" name="email" />
-      <input type="text" name="platform" />
-      <input type="text" name="followers" />
-      <input type="text" name="username" />
-      <textarea name="message"></textarea>
-    </form>
-    
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helm Labs</title>
+</head>
+
+<body>
+  <!-- Hidden forms for Netlify to detect during build (required for React SPAs) -->
+
+  <!-- Partnership Application Form (Home page) -->
+  <form name="partnership-application" netlify netlify-honeypot="bot-field" hidden>
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="text" name="platform" />
+    <input type="text" name="followers" />
+    <input type="text" name="username" />
+    <textarea name="message"></textarea>
+  </form>
+
+  <!-- Builder Application Form (Careers page) -->
+  <form name="builder-application" netlify netlify-honeypot="bot-field" hidden>
+    <input type="text" name="name" />
+    <input type="email" name="email" />
+    <input type="url" name="website" />
+    <input type="text" name="social" />
+    <textarea name="portfolio"></textarea>
+  </form>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>
