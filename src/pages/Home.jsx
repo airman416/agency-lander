@@ -140,6 +140,20 @@ const projects = [
         tag: "Web App / Growth Analytics",
         headline: "Predictive Social Content Engine",
         desc: "An analytics-backed web portal that scrapes viral social media triggers, generates optimized copy layouts, and runs predictive engagement simulations."
+    },
+    {
+        title: "Content Engine",
+        image: "/projects/content.png",
+        tag: "Web App / AI Writing Tools",
+        headline: "AI-Powered Social Repurposing Platform",
+        desc: "A three-pane distribution system that transforms single articles or posts into optimized LinkedIn carousels, newsletters, and image layouts with real-time editing previews."
+    },
+    {
+        title: "Feedshare",
+        image: "/projects/feedshare.png",
+        tag: "Mobile Product / Community Platform",
+        headline: "Campus Free-Food Sharing Network",
+        desc: "A photo-first feed utilizing live maps, room tracking, and headcounts to prevent food waste and streamline real-time distribution across campus."
     }
 ];
 
@@ -385,7 +399,7 @@ const Home = () => {
                         transition={{ duration: 0.6, delay: 0.4 }}
                         className="flex flex-wrap gap-6 mb-10"
                     >
-                        {["You own 100% of the code", "Direct line to the builder", "Cancel anytime"].map((item, i) => (
+                        {["You own 100% of the code", "Direct line to the builder", "Pause or pivot at any phase"].map((item, i) => (
                             <div key={i} className="flex items-center gap-2">
                                 <Check className="w-5 h-5 text-electric-violet" />
                                 <span className="text-silver font-medium text-sm">{item}</span>
